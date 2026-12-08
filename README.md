@@ -1,5 +1,7 @@
 # Hijri Calendar Companion
 
+**Download page:** <https://bosaj.github.io/hijri-calendar-companion/> (direct download of the latest release, with install steps)
+
 > A home-screen widget and reminders that put the Hijri date next to the Gregorian one on Android (Samsung first).
 
 **Status:** v0.2.0, a working Android app: the date engine, a home-screen widget and evening reminders. Not yet tested on a real phone. **Feasibility rating:** 4/10 — useful daily, but partly solved by built-in calendars in some regions.
