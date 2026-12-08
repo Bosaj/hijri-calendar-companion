@@ -1,0 +1,105 @@
+{
+  "name": "Hijri Calendar Companion",
+  "name_native": "رفيق التقويم الهجري",
+  "platform": "android",
+  "asset": "\\.apk$",
+  "accent": "#047857",
+  "tagline": {
+    "en": "The Hijri date next to the Gregorian one: a home-screen widget, a month view and evening reminders for white days, Ramadan and Eid. Nothing leaves the phone.",
+    "fr": "La date hégirienne à côté de la date grégorienne : un widget d'écran d'accueil, une vue du mois et des rappels la veille des jours blancs, du Ramadan et de l'Aïd. Rien ne quitte le téléphone."
+  },
+  "chips": [
+    {
+      "en": "Android 8.0+",
+      "fr": "Android 8.0+"
+    },
+    {
+      "en": "Arabic · French · English",
+      "fr": "Arabe · français · anglais"
+    },
+    {
+      "en": "No internet permission",
+      "fr": "Sans permission Internet"
+    },
+    {
+      "en": "Preview version",
+      "fr": "Version d'essai"
+    }
+  ],
+  "features": [
+    {
+      "title": {
+        "en": "Today",
+        "fr": "Aujourd'hui"
+      },
+      "text": {
+        "en": "The Hijri date above the Gregorian one, and what falls today.",
+        "fr": "La date hégirienne au-dessus de la date grégorienne, et ce qui tombe aujourd'hui."
+      }
+    },
+    {
+      "title": {
+        "en": "Month view",
+        "fr": "Vue du mois"
+      },
+      "text": {
+        "en": "Each Hijri month with the Gregorian day under each Hijri day. White days and occasions are highlighted.",
+        "fr": "Chaque mois hégirien avec le jour grégorien sous chaque jour. Jours blancs et occasions mis en évidence."
+      }
+    },
+    {
+      "title": {
+        "en": "Coming up",
+        "fr": "À venir"
+      },
+      "text": {
+        "en": "Ramadan, the two Eids, Arafah, the Islamic New Year, Ashura and the Mawlid, with dates and a countdown.",
+        "fr": "Ramadan, les deux Aïds, Arafat, le Nouvel An hégirien, Achoura et le Mawlid, avec dates et compte à rebours."
+      }
+    },
+    {
+      "title": {
+        "en": "Your calculation",
+        "fr": "Votre calcul"
+      },
+      "text": {
+        "en": "Umm al-Qura or the civil calendar, plus a day offset from −2 to +2 to follow the moon sighting in Morocco.",
+        "fr": "Umm al-Qura ou le calendrier civil, plus un décalage de −2 à +2 jours pour suivre l'observation du croissant au Maroc."
+      }
+    },
+    {
+      "title": {
+        "en": "Home-screen widget",
+        "fr": "Widget d'écran d'accueil"
+      },
+      "text": {
+        "en": "Both dates and today's occasion. It refreshes just after midnight and when the time zone changes.",
+        "fr": "Les deux dates et l'occasion du jour. Il se met à jour juste après minuit et au changement de fuseau."
+      }
+    },
+    {
+      "title": {
+        "en": "Evening reminders",
+        "fr": "Rappels la veille"
+      },
+      "text": {
+        "en": "A notification the evening before white days, Monday and Thursday fasts and occasions, at the hour you choose.",
+        "fr": "Une notification la veille des jours blancs, des jeûnes du lundi et du jeudi et des occasions, à l'heure choisie."
+      }
+    }
+  ],
+  "notes": [
+    {
+      "en": "Version 0.2 is a preview (debug) build and is not yet tested on many phones.",
+      "fr": "La version 0.2 est une version d'essai (debug), pas encore testée sur beaucoup de téléphones."
+    },
+    {
+      "en": "Morocco starts each month on moon sighting: set the day offset so the app matches the official date.",
+      "fr": "Au Maroc, chaque mois commence à l'observation du croissant : réglez le décalage pour suivre la date officielle."
+    },
+    {
+      "en": "If an update refuses to install, uninstall the old version first.",
+      "fr": "Si une mise à jour refuse de s'installer, désinstallez d'abord l'ancienne version."
+    }
+  ]
+}
